@@ -99,5 +99,12 @@
     "sector": "日本株",
     "irUrl": "https://finance.yahoo.co.jp/quote/6740.T/disclosure",
     "notes": ""
+  },
+  {
+    "code": "4918",
+    "name": "IVY COSMETICS CORP",
+    "sector": "日本株",
+    "irUrl": "https://finance.yahoo.co.jp/quote/4918.T/disclosure",
+    "notes": ""
   }
 ]
